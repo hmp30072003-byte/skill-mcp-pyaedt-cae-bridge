@@ -13,7 +13,6 @@ import json
 from pathlib import Path
 from typing import Any
 
-
 DEFAULT_PARAMETERS: dict[str, Any] = {
     "design_id": "mcp-pyaedt-cae-bridge-baseline",
     "nominal_load": 1.0,
